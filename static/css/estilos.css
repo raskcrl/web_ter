@@ -492,6 +492,12 @@ ul {
     line-height: 1;
 }
 
+.service-icon svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
 .service-card h3 {
     margin-top: 1.5rem;
     font-size: 1.18rem;
