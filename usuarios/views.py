@@ -34,7 +34,7 @@ def registro(request):
             )
             messages.success(
                 request,
-                "Tu cuenta fue creada correctamente. ¡Bienvenido a Web Ter!",
+                "Tu cuenta fue creada correctamente. ¡Bienvenido a RehabFit!",
             )
             return redirect("usuarios:perfil")
     else:

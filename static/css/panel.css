@@ -1,6 +1,6 @@
 .panel-body {
     background:
-        radial-gradient(circle at top right, rgba(31, 107, 88, 0.08), transparent 38%),
+        radial-gradient(circle at top right, rgba(56, 183, 197, 0.10), transparent 38%),
         var(--background);
 }
 
@@ -387,8 +387,8 @@
 }
 
 .panel-badge-muted {
-    background: #eef0ef;
-    color: #67716d;
+    background: #E9EEF3;
+    color: #64748B;
 }
 
 .panel-empty-text {
@@ -463,7 +463,7 @@
 }
 
 .panel-table tbody tr:hover {
-    background: #fbfdfc;
+    background: #FAFCFD;
 }
 
 .panel-table td > strong {
@@ -636,13 +636,13 @@ select.form-input {
 }
 
 .form-input::placeholder {
-    color: #8c9a94;
+    color: #94A3B8;
 }
 
 .form-input:focus {
     outline: none;
     border-color: var(--primary);
-    box-shadow: 0 0 0 4px rgba(31, 107, 88, 0.14);
+    box-shadow: 0 0 0 4px rgba(37, 99, 166, 0.14);
 }
 
 .panel-field.has-error .form-input {
@@ -774,8 +774,8 @@ select.form-input {
 }
 
 .panel-message-success {
-    border-color: #b9dfd0;
-    background: #eef8f3;
+    border-color: #BFE3E8;
+    background: #EAF7F9;
     color: var(--primary-dark);
 }
 

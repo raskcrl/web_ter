@@ -1,6 +1,6 @@
 .catalogo-body {
     background:
-        radial-gradient(circle at 90% 8%, rgba(31, 107, 88, 0.06), transparent 34%),
+        radial-gradient(circle at 90% 8%, rgba(56, 183, 197, 0.08), transparent 34%),
         var(--background);
 }
 
@@ -23,8 +23,8 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     background:
-        radial-gradient(circle at 90% 20%, rgba(31, 107, 88, 0.10), transparent 45%),
-        linear-gradient(135deg, #edf5f1 0%, #f7faf8 100%);
+        radial-gradient(circle at 90% 20%, rgba(56, 183, 197, 0.12), transparent 45%),
+        linear-gradient(135deg, #F4F8FB 0%, #FFFFFF 100%);
 }
 
 .catalogo-hero h1 {
@@ -49,9 +49,9 @@
     width: clamp(130px, 16vw, 170px);
     height: clamp(130px, 16vw, 170px);
     padding: 1rem;
-    border: 1px solid rgba(31, 107, 88, 0.18);
+    border: 1px solid rgba(56, 183, 197, 0.22);
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.72);
+    background: rgba(255, 255, 255, 0.82);
     box-shadow: var(--shadow-sm);
     text-align: center;
 }
@@ -117,7 +117,7 @@
 
 .categoria-chip:hover span,
 .categoria-chip.is-active span {
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.3);
     color: var(--white);
 }
 
@@ -186,7 +186,7 @@
     aspect-ratio: 16 / 10;
     overflow: hidden;
     background:
-        radial-gradient(circle at 35% 30%, #f2f9f5, var(--primary-soft));
+        radial-gradient(circle at 35% 30%, #FFFFFF, var(--primary-soft));
     color: var(--primary);
 }
 
@@ -260,17 +260,17 @@
 }
 
 .dificultad-principiante {
-    background: #e3f0e9;
+    background: var(--primary-soft);
     color: var(--primary-dark);
 }
 
 .dificultad-intermedio {
-    background: #faf0dc;
+    background: #fdf8ec;
     color: #7a5214;
 }
 
 .dificultad-avanzado {
-    background: #fbe5e2;
+    background: #fef3f2;
     color: #8e2f25;
 }
 
@@ -377,7 +377,7 @@
     overflow: hidden;
     border-radius: var(--radius-md);
     background:
-        radial-gradient(circle at 35% 30%, #f2f9f5, var(--primary-soft));
+        radial-gradient(circle at 35% 30%, #FFFFFF, var(--primary-soft));
     color: var(--primary);
 }
 

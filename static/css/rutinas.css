@@ -42,7 +42,7 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
     background:
-        radial-gradient(circle at 92% 5%, rgba(31, 107, 88, 0.07), transparent 42%),
+        radial-gradient(circle at 92% 5%, rgba(56, 183, 197, 0.08), transparent 42%),
         var(--surface);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
@@ -100,8 +100,8 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     background:
-        radial-gradient(circle at 88% 12%, rgba(31, 107, 88, 0.10), transparent 38%),
-        linear-gradient(135deg, #edf5f1 0%, #f9fbfa 100%);
+        radial-gradient(circle at 88% 12%, rgba(56, 183, 197, 0.12), transparent 38%),
+        linear-gradient(135deg, #F4F8FB 0%, #FFFFFF 100%);
 }
 
 .rutina-detalle-info {
@@ -125,9 +125,9 @@
 .rutina-objetivo {
     margin-top: 1.5rem;
     padding: 1rem 1.15rem;
-    border: 1px solid rgba(31, 107, 88, 0.16);
+    border: 1px solid rgba(56, 183, 197, 0.22);
     border-radius: var(--radius-sm);
-    background: rgba(255, 255, 255, 0.68);
+    background: rgba(255, 255, 255, 0.78);
 }
 
 .rutina-objetivo p {

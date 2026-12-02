@@ -4,9 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Web Ter: plataforma de apoyo a la rehabilitación física desde casa, con ejercicios adaptados, guía inteligente y seguimiento personal.">
-    <meta name="theme-color" content="#ffffff">
-    <title>Web Ter | Rehabilitación en casa</title>
+    <meta name="description" content="RehabFit: plataforma de apoyo a la rehabilitación física desde casa, con ejercicios adaptados, guía inteligente y seguimiento personal.">
+    <meta name="theme-color" content="#F4F8FB">
+    <title>RehabFit | Rehabilitación en casa</title>
+
+    <link rel="icon" type="image/png" href="{% static 'img/favicon-64.png' %}">
+    <link rel="shortcut icon" href="{% static 'img/favicon-64.png' %}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +22,9 @@
 
     <!-- Navegación -->
     <header class="navbar">
-        <a href="{% url 'inicio' %}" class="logo" aria-label="Web Ter, ir al inicio">
-            web<span>ter.</span>
+        <a href="{% url 'inicio' %}" class="logo" aria-label="RehabFit, ir al inicio">
+            <img src="{% static 'img/logo.jpg' %}" alt="" class="logo-image" width="38" height="38">
+            Rehab<span>Fit</span>
         </a>
 
         <nav class="nav-links" aria-label="Navegación principal">
@@ -97,8 +101,7 @@
                     </div>
 
                     <div class="visual-circle">
-                        <span>web</span>
-                        <strong>ter.</strong>
+                        <img src="{% static 'img/logo.jpg' %}" alt="Logotipo de RehabFit" class="visual-circle-logo">
                     </div>
 
                     <h3>Muévete con confianza</h3>
@@ -170,7 +173,7 @@
                 <span class="eyebrow">MOVIMIENTO PARA TODOS</span>
                 <h2 id="nosotros-title">La tecnología también puede acercarnos al bienestar.</h2>
                 <p>
-                    Web Ter busca facilitar el acceso a herramientas
+                    RehabFit busca facilitar el acceso a herramientas
                     de rehabilitación física desde casa, integrando
                     tecnología, accesibilidad y acompañamiento profesional.
                 </p>
@@ -184,7 +187,7 @@
                 </ul>
 
                 <p class="about-note">
-                    Web Ter es una plataforma de apoyo a la rehabilitación física.
+                    RehabFit es una plataforma de apoyo a la rehabilitación física.
                     No realiza diagnósticos ni sustituye la atención de un profesional de la salud.
                 </p>
             </div>
@@ -196,8 +199,9 @@
     <!-- Pie de página -->
     <footer class="footer">
         <div class="footer-brand">
-            <a href="{% url 'inicio' %}" class="logo" aria-label="Web Ter, ir al inicio">
-                web<span>ter.</span>
+            <a href="{% url 'inicio' %}" class="logo" aria-label="RehabFit, ir al inicio">
+                <img src="{% static 'img/logo.jpg' %}" alt="" class="logo-image" width="38" height="38">
+                Rehab<span>Fit</span>
             </a>
             <p>
                 Rehabilitación física desde casa, con tecnología accesible
@@ -216,7 +220,7 @@
             la valoración, el diagnóstico ni el tratamiento de un profesional de la salud.
         </p>
 
-        <p class="footer-copy">© 2026 Web Ter. Todos los derechos reservados.</p>
+        <p class="footer-copy">© 2026 RehabFit. Todos los derechos reservados.</p>
     </footer>
 
 </body>
