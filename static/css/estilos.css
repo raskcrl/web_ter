@@ -339,13 +339,14 @@ ul {
 }
 
 .hero .btn-secondary {
+    background: rgba(255, 255, 255, 0.12);
     border-color: rgba(255, 255, 255, 0.45);
     color: #FFFFFF;
 }
 
 .hero .btn-secondary:hover {
     background: rgba(255, 255, 255, 0.12);
-    border-color: rgba(255, 255, 255, 0.7);
+    border-color: rgba(255, 255, 255, 0.45);
     color: #FFFFFF;
 }
 
