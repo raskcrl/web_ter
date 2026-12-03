@@ -1,4 +1,5 @@
 {% extends "ejercicios/base_catalogo.html" %}
+{% load youtube_filters %}
 
 {% block title %}{{ ejercicio.nombre }} | RehabFit{% endblock %}
 
@@ -63,20 +64,32 @@
                 <a href="{% url 'ejercicios:lista' %}" class="btn btn-secondary">
                     Volver al catálogo
                 </a>
-
-                {% if ejercicio.video_url %}
-                    <a
-                        href="{{ ejercicio.video_url }}"
-                        class="btn btn-primary"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Ver video
-                    </a>
-                {% endif %}
             </div>
         </div>
     </article>
+
+    {% with embed_url=ejercicio.video_url|youtube_embed_url %}
+        {% if embed_url %}
+            <section class="ejercicio-video-bloque" aria-labelledby="video-title">
+                <div class="catalogo-listado-head">
+                    <div>
+                        <span class="eyebrow">VIDEO</span>
+                        <h2 id="video-title">Ver ejercicio</h2>
+                    </div>
+                </div>
+                <div class="ejercicio-video-frame">
+                    <iframe
+                        src="{{ embed_url }}"
+                        title="Video: {{ ejercicio.nombre }}"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen
+                    ></iframe>
+                </div>
+            </section>
+        {% endif %}
+    {% endwith %}
 
     <section class="ejercicio-instrucciones-bloque" aria-labelledby="instrucciones-title">
         <div class="catalogo-listado-head">
